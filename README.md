@@ -15,7 +15,7 @@ I like products where software meets the real world — especially **sport-tech 
 | Area | Stack |
 |---|---|
 | **Web** | TypeScript, React / Next.js, Vue / Nuxt.js, Angular, Tailwind CSS |
-| **Backend & data** | Node.js, Supabase (PostgreSQL, RLS, Auth), REST APIs, Stripe |
+| **Backend & data** | PHP / Symfony, Node.js, Supabase (PostgreSQL, RLS, Auth), REST APIs, Stripe |
 | **Mobile** | Android · Kotlin |
 | **Systems** | C, C++ (ECS, multithreading, UDP networking), Haskell, x86 assembly |
 | **DevOps** | Docker, Kubernetes, GitHub Actions, Vercel |
@@ -41,15 +41,21 @@ Modular game engine built on an **Entity-Component-System** architecture, multit
 Web and mobile app (iOS / Android) that chains *actions* and *reactions* across third-party APIs — Twitch, Spotify, Google Calendar, GitHub, Discord, Unsplash — in the spirit of IFTTT / Zapier. 14 actions, 13 reactions, 4 services (web, mobile, API, worker) with CI pipelines per service.
 `TypeScript` `Express` `Ionic` `Angular` `Docker` `GitHub Actions`
 
-### Other work
-- **Lina @ Noèse** *(6-month internship)* — front-end of an academic & career guidance platform in Nuxt.js, modular questionnaire engine, Kubernetes cluster maintenance.
+### Other projects
 - **Go AI** — an AI that plays the game of Go.
 - **Zappy, RayTracer, FTP & Teams servers in C, a C library in assembly** — Epitech systems projects.
 
 ---
 
+## 💼 Experience
+- **Cyclelab** — *Full-stack developer intern, Mar–Aug 2025 (6 months)* — APIs in Symfony 6.4 / Doctrine on PostgreSQL and Vue.js 3 / Twig interfaces to automate the processing of the group's retail operations data; GitLab CI/CD.
+- **Noèse** — *Web developer intern, Jul–Dec 2023 (6 months)* — front-end of Lina, an academic & career guidance platform, in Nuxt.js; modular questionnaire engine; Kubernetes cluster maintenance.
+
+---
+
 ## 🌍 Beyond code
-- 🇨🇳 Study abroad at **Beijing Jiaotong University**
+- 🇨🇳 Study year at **Beijing Jiaotong University** (Sep 2025 – Jul 2026) · English B2 · Chinese HSK 3
+- 🏊🚴🏃 Triathlon and weight training
 - 🎮 Organised 4 LAN parties (~30 players each) and represented Epitech as a student ambassador
 
-📫 **Contact:** [LinkedIn](https://www.linkedin.com/in/arnaud-augait/)
+📫 **Contact:** arnaudaugait@gmail.com · [LinkedIn](https://www.linkedin.com/in/arnaud-augait/)
